@@ -67,7 +67,7 @@ function makeTodo(todoObject) {
         
         trashButton.addEventListener('click', function() {
             removeTaskFromCompleted(todoObject.id);
-        });
+        });   
 
         container.append(undoButton, trashButton);
     } else{
